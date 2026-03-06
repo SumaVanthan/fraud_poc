@@ -1,0 +1,9 @@
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+faker
+pandas
+numpy
+scikit-learn
+pydantic

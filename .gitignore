@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+chroma_db_test/
+chroma_db_test2/
+chroma_db_simple_test/
+test_output.txt
+detector_output.txt
+vs_output.txt
+ver.txt
+eph.txt
+test_detector.py
+test_ephemeral.py
+check_version.py
+data/transactions.csv
